@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/info.css">
+    <title>burger</title>
+</head>
+<body>
+    <img class="menu1" src="images/menu1.png" alt="">
+    <p class="font-cheeseburger1">Cheeseburger Wendey's Burger</p>
+    <p class="burger-info">The Cheeseburger Wendy's Burger is a classic fast food burger that packs a punch of flavor in every bite. Made with a juicy beef patty cooked to perfection, it's topped with melted American cheese, crispy lettuce, ripe tomato, and crunchy pickles.</p>
+
+    <div class="spicy-portion">
+        <div class="spicy">
+            <p class="font-spicy">spicy</p>
+            <input class="range" type="range">
+            <div class="range-hot">
+                <p class="font-mild">Mild</p>
+                <p class="font-hot">Hot</p>
+            </div>
+        </div>
+        <div class="portion">
+            <button id="dec" class="btn-dec">-</button>
+            <h1 id="count">0</h1>
+            <button id="inc" class="btn-inc">+</button>
+        </div>
+    </div>
+
+    <div class="promokod">
+        <p class="font-promo">Promokod</p>
+        <input id="promo" class="input-promo" type="text" placeholder="promokodni kiriting">
+        <button id="btn" class="btn-promo">Check</button>
+        <ul id="list">
+
+        </ul>
+    </div>
+
+    <div class="order">
+        <button id="price" class="btn-price">$8.24</button>
+        <button id="order" class="btn-order">Order now</button>
+
+    </div>
+    <script src="js/info.js"></script>
+</body>
+</html>
